@@ -13,3 +13,9 @@ htmlcov/
 data/raw/*
 !data/raw/.gitkeep
 PROJECT_WRITEUP.md
+
+# Private project creation specifications
+[Cc][Rr][Ee][Aa][Tt][Ii][Oo][Nn].[Mm][Dd]
+[Cc][Rr][Ee][Aa][Tt][Ii][Oo][Nn][._ -]*.[Mm][Dd]
+[Cc][Rr][Ee][Aa][Tt][Ii][Oo][Nn][Vv][0-9]*.[Mm][Dd]
+[Cc][Rr][Ee][Aa][Tt][Ii][Oo][Nn][0-9]*.[Mm][Dd]
